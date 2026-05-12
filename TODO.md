@@ -1,0 +1,9 @@
+- [x] Create Streamlit application (app.py) for KNN regression on Housing.csv
+- [x] Implement preprocessing (yes/no -> 1/0, furnishingstatus label encoding)
+- [x] Implement train/test split, StandardScaler, KNeighborsRegressor with user-tunable k
+- [x] Display metrics (MAE, MSE, R2) and data preview
+- [x] Add prediction UI for price using feature inputs
+- [x] Add optional CSV upload support
+- [x] Create requirements.txt
+- [x] Create README.md with run instructions
+- [ ] Smoke test: `streamlit run app.py` (requires Python/Streamlit installed)
